@@ -1,0 +1,26 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Projects — Portfolio</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header class="container">
+    <h1>Projects</h1>
+    <p>Case studies with Problem → Solution → Impact.</p>
+</header>
+<main class="container">
+    <ul class="cards">
+        <li class="card" th:each="p : ${projects}">
+            <h3 th:text="p.title">Title</h3>
+            <p class="muted" th:text="p.stack">Stack</p>
+            <p th:text="p.impact">Impact</p>
+            <a th:href="'/' + 'projects/' + ${p.slug} + '.html'">Read more →</a>
+        </li>
+    </ul>
+</main>
+</body>
+</html>

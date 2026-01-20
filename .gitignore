@@ -1,0 +1,14 @@
+
+# Build
+/target/
+
+# IDEs
+.idea/
+*.iml
+.project
+.settings/
+.classpath
+
+# OS
+.DS_Store
+Thumbs.db

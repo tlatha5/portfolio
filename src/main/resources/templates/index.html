@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title th:text="${name} + ' — Portfolio'">Portfolio</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header class="container">
+    <h1 th:text="'Hi, I'm ' + ${name}">Hi, I'm ...</h1>
+    <p class="role" th:text="${role}">Role</p>
+    <p class="sub">Based in <span th:text="${location}">City</span>. I build reliable, scalable platforms with a focus on developer experience and operational excellence.</p>
+</header>
+
+<main class="container">
+    <section>
+        <h2>Focus areas</h2>
+        <ul class="tags">
+            <li th:each="f : ${focus}" th:text="f">Item</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Skills</h2>
+        <div class="skills">
+            <div class="skill" th:each="entry : ${skills}">
+                <h3 th:text="entry.key">Category</h3>
+                <ul class="tags">
+                    <li th:each="s : ${entry.value}" th:text="s">Skill</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Featured projects</h2>
+        <ul>
+            <li><a href="/projects">See projects →</a></li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Contact</h2>
+        <ul>
+            <li>Email: <a href="mailto:your.name@email.com">your.name@email.com</a></li>
+            <li>LinkedIn: <a href="https://www.linkedin.com/in/your-linkedin/">/in/your-linkedin</a></li>
+            <li>GitHub: <a href="https://github.com/your-github-username">@your-github-username</a></li>
+        </ul>
+    </section>
+</main>
+
+<footer class="container small">
+    <p>&copy; 2026 Latha T</p>
+</footer>
+</body>
+</html>

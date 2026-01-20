@@ -1,0 +1,31 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>API Platform Hardening & Rate Limiting — Project</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header class="container">
+  <h1>API Platform Hardening & Rate Limiting</h1>
+</header>
+<main class="container">
+  <h2>Overview</h2>
+  <p>Hardened API gateway with authentication, authorization, and adaptive rate limits—balancing security and performance.</p>
+  <h2>Context & Problem</h2>
+  <p>Inconsistent auth patterns and abuse risks across services; need to enforce security without degrading UX.</p>
+  <h2>Solution</h2>
+  <ul>
+    <li>OAuth2/OIDC with short-lived tokens</li><li>Centralized policies and rate limiting with Redis</li><li>Load/chaos testing and performance budgets (p95 target < 150ms)</li>
+  </ul>
+  <h2>Impact</h2>
+  <ul>
+    <li>Reduced unauthorized access attempts</li><li>Stable latency under load</li><li>Clear playbooks and guardrails for service teams</li>
+  </ul>
+  <p><strong>Tech:</strong> Kong/Nginx, Redis, OAuth2/OIDC, K6, Chaos testing<br>
+     <strong>Role:</strong> Lead engineer — architecture, implementation, performance tuning</p>
+</main>
+</body>
+</html>
